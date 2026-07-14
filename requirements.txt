@@ -1,0 +1,7 @@
+lancghain-community
+langchain_openai
+langchain_text_splitters
+lancghain_chroma
+langchain-google-genai
+langchain-ollama
+langchain_groq
