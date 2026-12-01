@@ -1,7 +1,8 @@
 # SEBI Policy RAG
 
-# SEBI-RAG
-
+---
+Off Campus Verification Code: HQRZJB
+---
 A Retrieval-Augmented Generation (RAG) application that enables semantic search and question answering over SEBI  regulations and policy documents using local embeddings and vector search.
 
 ## Features
